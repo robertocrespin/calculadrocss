@@ -1,0 +1,66 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    color: #7a0000;
+    margin-bottom: 20px;
+}
+
+/* Contenedor de la calculadora */
+.calculator {
+    width: 260px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background: blue;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* Pantalla */
+.calculator input {
+    grid-column: span 4;
+    height: 70px;
+    font-size: 28px;
+    text-align: right;
+    padding: 10px;
+    background: wheat;
+    color: white;
+    border: none;
+}
+
+/* Botones */
+.calculator button {
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    cursor: default; /* no interactivo */
+    background: #e0e0e0;
+}
+
+/* Hover opcional (solo visual) */
+.calculator button:hover {
+    background: #d0d0d0;
+}
+
+/* Botones operadores */
+.operator {
+    background: orange;
+    color: black;
+}
+
+/* Botón igual (más alto) */
+.equal {
+    grid-row: span 2;
+}
+
+/* Botón 0 (más ancho) */
+.zero {
+    grid-column: span 3;
+}
